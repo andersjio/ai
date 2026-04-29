@@ -1,0 +1,18 @@
+{
+  "name": "verification-pipeline",
+  "version": "0.1.3",
+  "description": "Verification Engineering skills for AI-assisted teams. The Spec Orchestrator turns loose feature ideas into dev-ready specs by challenging them against the codebase and business context — the same way an experienced backend engineer would. Designed to grow into a full four-agent verification pipeline.",
+  "author": {
+    "name": "Anders Lykke",
+    "email": "anders@lykke.it"
+  },
+  "homepage": "https://github.com/abj-it/verification-pipeline",
+  "keywords": [
+    "verification",
+    "spec",
+    "ai-assisted-development",
+    "code-review",
+    "quality",
+    "sdlc"
+  ]
+}
